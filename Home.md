@@ -3,6 +3,10 @@ Bienvenido a la wiki de **Minijuegos**!
 
 Aquí podrás encontrar toda la información necesaria para poder usar y disfrutar del programa a la perfección. Desde un tutorial sobre cómo jugar correctamente hasta imágenes y vídeos de ejemplos. Esperemos que le sea de gran ayuda!
 
+Funcionalidades implementadas en el programa:
+
+
+
 Funciones implementadas, sus prototipos y organización:
 
 Como se puede comprobar sin ningún tipo de problema, el programa está dividido principalmente en tres minijuegos: _Cifras y letras_,_Hundir la flota_ y _Trivial_. Esta forma de organizar el trabajo fue pensada para una mayor precisión en cada parte del código y una mejor organización a la hora de estructurar el programa. Cada componente del equipo se ha encargado personalmente de cada juego y las partes generales, como el diagrama de flujo o esta misma wiki, han sido repartidas equitativamente para que cada uno tengo la misma cantidad de trabajo y se centre en el éxito de cada parte para un resultado final exitoso.
