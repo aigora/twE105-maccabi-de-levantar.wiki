@@ -3,9 +3,9 @@ Bienvenido a la wiki de **Minijuegos**!
 
 Aquí podrás encontrar toda la información necesaria para poder usar y disfrutar del programa a la perfección. Desde un tutorial sobre cómo jugar correctamente hasta imágenes y vídeos de ejemplos. Esperemos que le sea de gran ayuda!
 
-Funcionalidades implementadas en el programa:
+Funcionalidades implementadas en el programa: 
 
-
+El programa cuenta con una gran serie de funcionalidades, para empezar cuenta con una opción inicial de jugador o administrador la cuál te permite modificar las listas de la tienda y de animales. Aquí podemos observar esta funcionalidad: ![]
 
 Funciones implementadas, sus prototipos y organización:
 
