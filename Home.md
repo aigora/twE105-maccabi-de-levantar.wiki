@@ -9,7 +9,7 @@ El programa cuenta con una gran serie de funcionalidades, para empezar cuenta co
 
 A continuación accedemos a un menú principal mediante el cuál podemos acceder a las distintas partes de los minijuegos o incluso salir del programa: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/MenúPrincipal.jpg)
 
-En la opción de cifras y letras nos encontramos el primer juego del programa cuyo inicio es el siguiente: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/PrincipioCifrasyLetras.jpg)
+En la opción de cifras y letras nos encontramos el primer juego del programa, el cuál reta a nuestro intelecto, nos da la opción de leer las instrucciones y nos deja elegir entre cifras o letras. El inicio es el siguiente: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/PrincipioCifrasyLetras.jpg)
 
 En la opción de hundir la flota podemos disponer de un tablero similar a cualquier juego de hundir la flota en cualquier plataforma. El resultado obtenido es: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/TableroHundirFlota.jpg)
 
