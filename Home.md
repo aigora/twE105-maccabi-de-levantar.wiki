@@ -5,7 +5,18 @@ Aquí podrás encontrar toda la información necesaria para poder usar y disfrut
 
 Funcionalidades implementadas en el programa: 
 
-El programa cuenta con una gran serie de funcionalidades, para empezar cuenta con una opción inicial de jugador o administrador la cuál te permite modificar las listas de la tienda y de animales. Aquí podemos observar esta funcionalidad: ![]
+El programa cuenta con una gran serie de funcionalidades, para empezar cuenta con una opción inicial de jugador o administrador la cuál te permite modificar las listas de la tienda y de animales. Aquí podemos observar esta funcionalidad: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/OpciónAdmin.jpg)
+
+A continuación accedemos a un menú principal mediante el cuál podemos acceder a las distintas partes de los minijuegos o incluso salir del programa: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/MenúPrincipal.jpg)
+
+En la opción de cifras y letras nos encontramos el primer juego del programa cuyo inicio es el siguiente: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/PrincipioCifrasyLetras.jpg)
+
+En la opción de hundir la flota podemos disponer de un tablero similar a cualquier juego de hundir la flota en cualquier plataforma. El resultado obtenido es: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/TableroHundirFlota.jpg)
+
+En la opción del trivial, nos permite empezar a jugar a este maravilloso juego con una introducción acerca del juego y la elección (disponible en todos los juegos) de leer las instrucciones. La disposición es la siguiente: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/PrincipioTrivial.jpg)
+
+Finalmente la opción de la tienda te muestra todos los premios posibles y los puntos que se necesitan para obtenerlos. El escaparate es el siguiente: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/Tienda.jpg)
+
 
 Funciones implementadas, sus prototipos y organización:
 
