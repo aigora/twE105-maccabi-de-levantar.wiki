@@ -3,6 +3,10 @@ Bienvenido a la wiki de **Minijuegos**!
 
 Aquí podrás encontrar toda la información necesaria para poder usar y disfrutar del programa a la perfección. Desde un tutorial sobre cómo jugar correctamente hasta imágenes y vídeos de ejemplos. Esperemos que le sea de gran ayuda!
 
+Contenido del trabajo:
+
+El programa consiste en una plataforma de minijuegos interactiva que cuenta con 3 minijuegos clásicos: cifras y letras, hundir la flota y trivial. Al finalizar cada juego, el jugador recibe (dependiendo de su desempeño en el juego) una serie de puntos, que se traducen en tickets que puede usar en una tienda virtual para adquirir premios.
+
 Funcionalidades implementadas en el programa: 
 
 El programa cuenta con una gran serie de funcionalidades, para empezar cuenta con una opción inicial de jugador o administrador la cuál te permite modificar las listas de la tienda y de animales. Aquí podemos observar esta funcionalidad: ![](https://github.com/aigora/twE105-maccabi-de-levantar/blob/master/Images/OpciónAdmin.jpg)
