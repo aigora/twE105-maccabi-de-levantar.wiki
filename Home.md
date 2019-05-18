@@ -58,6 +58,5 @@ Como usuario puedes ir acumulando puntos a medida que vas jugando y ganando jueg
 
 Por último, el fichero _animales.txt_ realiza una función vital en este caso para el juego de: cifras y letras. Si eliges la opción de las letras, el juego consiste en introducir nombres de animales con letras generadas al azar. No obstante, almacenar todos los animales existentes es algo complicado, pero gracias a este fichero se convierte en algo más accesible. Mediante un programa _.c_ realizado aparte, mediante un bucle _while (strcmp(animal)!="fin")_ el administrador introduce animales que se van escribiendo en el fichero separados por _;_. Finalmente en una función del proyecto principal el programa compara el animal introducido por el usuario con los animales del fichero y si coinciden, el animal es válido, sino, el animal no es aceptado y tienes que seguir intentándolo.
 
-
-
+Esto es todo lo que deberías de saber acerca del programa, sólo nos queda desearos que disfrutéis usándolo y que cualquier especificación que no venga explicada aquí en la wiki, está especificada en el propio programa. Disfrutad y un buen saludo de parte de Maccabi Studios!
 
