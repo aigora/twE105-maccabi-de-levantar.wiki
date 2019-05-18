@@ -3,6 +3,7 @@ Bienvenido a la wiki de **Minijuegos**!
 
 Aquí podrás encontrar toda la información necesaria para poder usar y disfrutar del programa a la perfección. Desde un tutorial sobre cómo jugar correctamente hasta imágenes y vídeos de ejemplos. Esperemos que le sea de gran ayuda!
 
+
 Contenido del trabajo y comparación entre objetivos iniciales y finales:
 
 El programa consiste en una plataforma de minijuegos interactiva que cuenta con 3 minijuegos clásicos: cifras y letras, hundir la flota y trivial. Al finalizar cada juego, el jugador recibe (dependiendo de su desempeño en el juego) una serie de puntos, que se traducen en tickets que puede usar en una tienda virtual para adquirir premios. Contiene una estructura que es usada múltiples veces en el _Trivial_, tres ficheros: para la tienda, para los animales en el _Cifras y letras_ y para guardar los usuarios y sus correspondientes tickets, diversas funciones con sus distintas funcionalidades, uso de punteros, matrices (para el tablero del _Hundir la flota_) y sobre todo una gran cantidad de ganas y esfuerzo.
